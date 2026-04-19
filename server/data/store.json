@@ -1,0 +1,63 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Demo Patient",
+      "email": "patient@medtrack.app",
+      "password": "demo123",
+      "role": "patient",
+      "lastLoginAt": null
+    },
+    {
+      "id": 2,
+      "name": "CityCare Owner",
+      "email": "pharmacy@medtrack.app",
+      "password": "demo123",
+      "role": "pharmacy",
+      "shopName": "CityCare Pharmacy",
+      "shopLocation": "Coimbatore",
+      "latitude": 11.0168,
+      "longitude": 76.9558,
+      "lastLoginAt": null
+    }
+  ],
+  "medicines": [
+    {
+      "id": 1,
+      "ownerId": 2,
+      "name": "Paracetamol 500mg",
+      "pharmacyName": "CityCare Pharmacy",
+      "location": "Coimbatore",
+      "latitude": 11.0168,
+      "longitude": 76.9558,
+      "price": 32,
+      "stock": 92,
+      "expiryDate": "2026-04-15"
+    },
+    {
+      "id": 2,
+      "ownerId": 2,
+      "name": "Cetirizine 10mg",
+      "pharmacyName": "MediHub",
+      "location": "Coimbatore",
+      "latitude": 11.0183,
+      "longitude": 76.9725,
+      "price": 45,
+      "stock": 9,
+      "expiryDate": "2026-03-24"
+    },
+    {
+      "id": 3,
+      "ownerId": 2,
+      "name": "Amoxicillin 250mg",
+      "pharmacyName": "HealthMart",
+      "location": "Coimbatore",
+      "latitude": 11.0051,
+      "longitude": 76.9612,
+      "price": 85,
+      "stock": 0,
+      "expiryDate": "2026-06-30"
+    }
+  ],
+  "sosRequests": []
+}
